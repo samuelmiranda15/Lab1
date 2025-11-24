@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="layout.css" />
+		<link rel="stylesheet" href="tablas.css" />
+		<link rel="stylesheet" href="listas.css">
+		<link rel="stylesheet" href="formulario.css">
+		<title>Layout con CSS Grid</title>
+	</head>
+	<body>
+		<div class="grid">
+			<header class="header">
+				<h2>Header</h2>
+			</header>
+			<main class="main">
+				<h2>Contenido</h2>
+				<img src="imagen.jpg" width="500" height="500" alt="">
+			</main>
+			<aside class="aside">
+				<h2>Aside</h2>
+			</aside>
+			<footer class="footer">
+				<h2>Footer</h2>
+			</footer>
+		</div>
+		<table class="tabla">
+			<thead>
+				<tr>
+					<th>ID</th>
+					<th>Nombre</th>
+					<th>Correo</th>
+					<th>País</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>1</td>
+					<td>Carlos</td>
+					<td>carlos@gmail.com</td>
+					<td>México</td>
+				</tr>
+				<tr class="azul">
+					<td>2</td>
+					<td>Alex</td>
+					<td>alex@gmail.com</td>
+					<td>España</td>
+				</tr>
+				<tr>
+					<td>3</td>
+					<td>Cesar</td>
+					<td>cesar@gmail.com</td>
+					<td>Argentina</td>
+				</tr>
+				<tr>
+					<td>4</td>
+					<td>Manuel</td>
+					<td>manuel@gmail.com</td>
+					<td>Perú</td>
+				</tr>
+				<tr>
+					<td>5</td>
+					<td>Teresita</td>
+					<td>teresita@gmail.com</td>
+					<td>México</td>
+				</tr>
+			</tbody>
+		</table>
+		<ol class="lista">
+			<li>Elemento 1</li>
+			<li>Elemento 2</li>
+			<li>
+				Elemento 3
+				<ul>
+					<li>Sub-elemento 1</li>
+					<li>Sub-elemento 2</li>
+					<li>Sub-elemento 3</li>
+				</ul>
+			</li>
+			<li>Elemento 4</li>
+			<li>Elemento 5</li>
+		</ol>
+
+		<ul class="lista2">
+			<li>Elemento 1</li>
+			<li>Elemento 2</li>
+			<li>
+				Elemento 3
+				<ul>
+					<li>Sub-elemento 1</li>
+					<li>Sub-elemento 2</li>
+					<li>Sub-elemento 3</li>
+				</ul>
+			</li>
+			<li>Elemento 4</li>
+			<li>Elemento 5</li>
+		</ul>
+		<main>
+			<div class="mensaje">
+				<h1>Hola!</h1>
+				<p>Mandame un mensaje y te respondere a la brevedad.</p>
+			</div>
+
+			<form action="" class="formulario">
+				<div class="grupo">
+					<label for="nombre">Nombre: <span class="leyenda">(obligatorio)</span></label>
+					<input type="text" name="nombre" id="nombre" placeholder="John Doe" />
+				</div>
+				<div class="grupo" data-invalid>
+					<label for="correo">Correo: <span class="leyenda">(obligatorio)</span></label>
+					<input type="text" name="correo" id="correo" placeholder="correo@correo.com" />
+				</div>
+				<div class="grupo">
+					<label for="pais">País:</label>
+					<select name="pais" id="pais">
+						<option value="méxico">México</option>
+						<option value="méxico">España</option>
+						<option value="méxico">Colombia</option>
+					</select>
+				</div>
+				<div class="grupo">
+					<label>Asunto:</label>
+					<label for="opcion1" class="radio">
+						<input type="radio" name="opcion" id="opcion1" value="información" />
+						<span>Solicito Información</span>
+					</label>
+					<label for="opcion2" class="radio">
+						<input type="radio" name="opcion" id="opcion2" value="contatratación" />
+						<span>Me gustaría contratarte</span>
+					</label>
+					<label for="opcion3" class="radio">
+						<input type="radio" name="opcion" id="opcion3" value="otro" />
+						<span>Otro</span>
+					</label>
+				</div>
+				<div class="grupo">
+					<label for="mensaje">Mensaje:</label>
+					<textarea name="mensaje" id="mensaje" placeholder="Mensaje adicional:"></textarea>
+				</div>
+				<div class="grupo">
+					<label for="terminos" class="radio">
+						<input type="checkbox" name="terminos" id="terminos" />
+						<span>Suscribirse a la lista de correos promocionales</span>
+					</label>
+				</div>
+
+				<button type="submit">Enviar</button>
+			</form>
+		</main>
+	</body>
+</html>
